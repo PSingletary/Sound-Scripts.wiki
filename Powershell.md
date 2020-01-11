@@ -1,0 +1,1 @@
+[Console.Beep Method](https://docs.microsoft.com/en-us/dotnet/api/system.console.beep?view=netframework-4.8)
